@@ -115,7 +115,7 @@ The goal of this website is to:
 
 ## 🌐 Live Demo
 
-👉 https://your-cafe-website.lovable.app  
+👉 https://future-fs-03-8vrlb3g4a-namratha18-hubs-projects.vercel.app
 
 ---
 
